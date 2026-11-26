@@ -1,3 +1,5 @@
+date
 git add --all
 git commit -m "${1}"
-git push -u origin dev
+branch=`git branch --show-current`
+git push -u origin ${branch}
