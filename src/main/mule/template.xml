@@ -31,7 +31,7 @@
         <http-policy:source>
           <try>
           
-          	<set-variable variableName="logLabel" value="DATABLIND_POLICY 1.2.23: " />
+          	<set-variable variableName="logLabel" value="DATABLIND_POLICY 1.2.24: " />
        		<!-- <set-variable variableName="sensitiveFields" value="{{{sensitiveFields}}}" /> -->
        		  <set-variable variableName="sensitiveFieldsMultiLine" value="{{{sensitiveFieldsMultiLine}}}" />
             <set-variable variableName="dataBlindApiUri" value="{{{dataBlindApiUri}}}" />
